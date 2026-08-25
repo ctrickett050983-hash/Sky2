@@ -1,0 +1,29 @@
+
+# Unreal Engine generated / intermediate
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+.vscode/
+*.VC.db
+*.opensdf
+*.opendb
+*.sdf
+*.sln
+*.suo
+*.xcodeproj
+*.xcworkspace
+
+# Compiled source
+*.obj
+*.o
+*.pdb
+
+# Packaged builds
+Packaged/
+
+# OS
+.DS_Store
+Thumbs.db
